@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fde2e4, #e2ece9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main card */
+.container {
+    width: 360px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #7a7a7a;
+    font-weight: 600;
+}
+
+/* Input area */
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid #e6e6e6;
+    outline: none;
+    background: #f9f9f9;
+}
+
+input:focus {
+    border-color: #f4acb7;
+}
+
+/* Button */
+button {
+    padding: 12px 18px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    background: #f4acb7;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e598a3;
+}
+
+/* Task list */
+ul {
+    list-style: none;
+}
+
+li {
+    background: #f8edeb;
+    padding: 12px 15px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #555;
+}
+
+/* Completed task */
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Icons */
+.task-buttons span {
+    cursor: pointer;
+    font-size: 18px;
+}
